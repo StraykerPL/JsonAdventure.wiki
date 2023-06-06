@@ -4,12 +4,20 @@ Here are located all ADRs (Architecture Decision Records) describing, how I made
 
 ### Template:
 
-> # Title
-> ## Status
+> Title
+
+> Status
+
 > What is the status, such as proposed, accepted, rejected, deprecated, superseded, etc.?
-> ## Context
+
+> Context
+
 > What is the issue that we're seeing that is motivating this decision or change?
-> ## Decision
+
+> Decision
+
 > What is the change that we're proposing and/or doing?
-> ## Consequences
+
+> Consequences
+
 > What becomes easier or more difficult to do because of this change?
